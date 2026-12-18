@@ -316,8 +316,9 @@ Dashboard URL:
 http://localhost:30300/d/food-ordering-performance/food-ordering-application-performance
 
 Export in repository: `monitoring/grafana/dashboard.json` and
-`docs/evidence/grafana-dashboard-export.json`. Screenshot:
-`docs/screenshots/grafana-dashboard.png`.
+`docs/evidence/grafana-dashboard-export.json`. Screenshots:
+`docs/screenshots/grafana-dashboard-normal.png` (normal traffic) and
+`docs/screenshots/grafana-dashboard-alert.png` (during the latency test).
 
 ### 4.5 Grafana alert rule
 
