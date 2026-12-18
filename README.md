@@ -1,6 +1,6 @@
 # SET B — Online Food Ordering System on Kubernetes (SSED — AI316B)
 
-**Student:** Satyam (**GitHub:** [Satyam-1o](https://github.com/Satyam-1o))  
+**Student:** Satyam Kumar (**GitHub:** [Satyam-1o](https://github.com/Satyam-1o))  
 **Repository (fork):** https://github.com/Satyam-1o/SSED-ESE-Set-B  
 **Application:** Campus Eats — Angular frontend + Spring Boot REST API + MySQL  
 **Cluster:** kind (`kindest/node:v1.37.0`) running on Docker Desktop (Linux)
